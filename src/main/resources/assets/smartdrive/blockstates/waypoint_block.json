@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "smartdrive:block/waypoint_block"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "itemGroup.smartdrive": "SmartDrive 自动驾驶",
+  "item.smartdrive.route_recorder": "路线记录仪",
+  "item.smartdrive.vehicle_manager": "路线仪表盘",
+  "item.smartdrive.vehicle_manager.tooltip": "右键：打开路网地图（道路/车道/车辆）",
+  "item.smartdrive.vehicle_manager.tooltip_stop": "潜行 + 右键：停止最近的自动驾驶车辆",
+  "item.smartdrive.route_recorder.tooltip": "右键方块：记录一个路径点",
+  "item.smartdrive.route_recorder.tooltip_remove": "潜行 + 右键：撤销最后一个路径点",
+  "item.smartdrive.route_recorder.tooltip_select": "在车辆管理器中选择/新建路线后再用记录仪编辑",
+  "block.smartdrive.waypoint_block": "路径点方块"
+}

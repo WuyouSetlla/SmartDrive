@@ -1,0 +1,11 @@
+{
+  "itemGroup.smartdrive": "SmartDrive",
+  "item.smartdrive.route_recorder": "Route Recorder",
+  "item.smartdrive.vehicle_manager": "Route Dashboard",
+  "item.smartdrive.vehicle_manager.tooltip": "Right-click: open road map (roads/lanes/vehicles)",
+  "item.smartdrive.vehicle_manager.tooltip_stop": "Sneak + right-click: stop nearest autopilot vehicle",
+  "item.smartdrive.route_recorder.tooltip": "Right-click a block to add a route point",
+  "item.smartdrive.route_recorder.tooltip_remove": "Sneak + right-click to remove the last point",
+  "item.smartdrive.route_recorder.tooltip_select": "Select or create a route in the Vehicle Manager before editing",
+  "block.smartdrive.waypoint_block": "Waypoint Block"
+}
